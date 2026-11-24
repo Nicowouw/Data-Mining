@@ -1,0 +1,13 @@
+# raw data and large caches (regenerate with: python -m src.data && python -m src.features)
+data/raw/
+data/*.npz
+results/dirsage_embeddings.npy
+
+# course material, not project work
+AI3602 Data Mining*.md
+
+__pycache__/
+*.pyc
+
+# raw stdout logs (contain local paths); results live in the CSV/JSON files
+results/*_log.txt
