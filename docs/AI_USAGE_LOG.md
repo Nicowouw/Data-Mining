@@ -5,7 +5,7 @@
 | Tool | Type | Used for |
 |---|---|---|
 | Claude Code (Anthropic, model Claude Opus 5.5) in VS Code | AI coding agent with shell, file and package-install tools | Reading the brief, project design, writing all of `src/` and `app/`, running experiments, debugging, drafting docs |
-| Gemini | Gemini | Interpreting the results, suggesting the style and content of the poster |
+| Gemini | LLM | Interpreting the results, suggesting the style and content of the poster |
 
 ## 2. Evaluating candidate topics (value and feasibility)
 
