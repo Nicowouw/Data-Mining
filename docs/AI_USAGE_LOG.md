@@ -97,7 +97,7 @@ interpreting results for the audience.
 
 ## 8. Highlight moments
 
-Candidate from this project: the agent diagnosed why GNNs underperform tree models by
+The agent diagnosed why GNNs underperform tree models by
 measuring class-conditional homophily, which turned a negative result into the poster's central insight.
 
 ## 9. Summary and reflection
